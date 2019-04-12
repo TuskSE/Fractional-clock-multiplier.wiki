@@ -12,3 +12,7 @@ Selectable trigger/gate output modes.
 
 Selectable CV control over all paramaters, with attenuverter. 
 
+![](https://github.com/TuskSE/Fractional-clock-multiplier/blob/master/Kicad%20schematic/Fractional%20clock%20divider%20PCB%202/Schematic.png?raw=true)
+![](https://github.com/TuskSE/Fractional-clock-multiplier/blob/master/Panel%20mockup.png) ![](https://github.com/TuskSE/Fractional-clock-multiplier/blob/master/Kicad%20schematic/Fractional%20clock%20divider%20PCB%202/topPCB.png?raw=true) 
+![](https://github.com/TuskSE/Fractional-clock-multiplier/blob/master/Kicad%20schematic/Fractional%20clock%20divider%20PCB%202/bottomPCB.png)
+![](https://github.com/TuskSE/Fractional-clock-multiplier/blob/master/Kicad%20schematic/Fractional%20clock%20divider%20PCB%202/render.png?v=4&s=200)
